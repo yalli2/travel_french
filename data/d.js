@@ -91,7 +91,7 @@ window.VAMOS.chapters.push({
   ],
   tips: [
     {mk: "lang", ko: "“잃어버렸다”는 J'ai perdu ~ (내가 잃음), “도둑맞았다”는 On m'a volé ~ (누군가 훔쳐 감)로 구분합니다. on은 “누군가”를 뜻하는 편리한 주어예요. 참고로 le vol은 “도난”이기도 하고 “비행편”이기도 해서 공항에서도 자주 보여요."},
-    {mk: "culture", ko: "도시에서는 국가경찰(Police nationale)의 commissariat에서, 시골 지역에서는 헌병경찰(Gendarmerie)에서 신고를 받아요. 신고하면 받는 접수증(récépissé de plainte)이 보험 청구에 필요해요. 온라인으로 사전 신고(pré-plainte en ligne)를 하고 방문하면 시간을 줄일 수도 있어요."},
+    {mk: "culture", ko: "도시에서는 국가경찰(Police nationale)의 commissariat에서, 시골 지역에서는 헌병경찰(Gendarmerie)에서 신고를 받아요. 신고하면 받는 접수증(récépissé de plainte)이 보험 청구에 필요해요. 범인을 모르는 도난은 Ma Sécurité 사이트에서 온라인 신고(plainte en ligne)도 할 수 있지만 본인 인증 등 조건이 있으니, 여행자는 가까운 경찰서를 찾는 편이 확실해요."},
     {mk: "culture", ko: "여권을 잃어버렸다면 경찰 접수증을 받은 뒤 주프랑스 대한민국 대사관에서 여행증명서나 긴급여권을 발급받아야 합니다. 프랑스어로 분실물 센터는 “찾은 물건(objets trouvés)”이라고 부르는 점도 재미있죠. 여권 사본과 사진을 따로 보관해 두면 훨씬 빨라져요."}
   ],
   vocab: [
